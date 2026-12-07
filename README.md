@@ -56,7 +56,6 @@ A two-motor robot car that I drive with a handheld infrared (IR) remote.
 
 ## Lab Reports & Data
 
-- **Lab 1 – Engineering Societies** (PDF)
 - **Lab 5 – 3D Modeling & Printing** post-lab analysis (wearable UV sensor prototype, 3D printing material comparison)
 - **Lab 6** – data analysis (Excel)
 - **Ozone data** – environmental data spreadsheet
