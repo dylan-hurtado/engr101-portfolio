@@ -56,10 +56,10 @@ A two-motor robot car that I drive with a handheld infrared (IR) remote.
 
 ## Lab Reports & Data
 
-- **Lab 5 – 3D Modeling & Printing** post-lab analysis (wearable UV sensor prototype, 3D printing material comparison)
-- **Lab 6** – data analysis (Excel)
+- **Lab 5 – 3D Modeling & Printing** (PDF): post-lab analysis of the wearable UV sensor prototype and a comparison of 3D printing materials (PLA, PETG, ABS, PC, carbon fiber)
+- **Lab 6** (Excel): the raw washer measurements and the formulas behind the inspection report
 - **Ozone data** – environmental data spreadsheet
-- **Helping Hands Inspection Report** – engineering inspection report
+- **Helping Hands Inspection Report** (PDF + Word): pre-production inspection of 50 stainless steel washers measured with a digital caliper; mean, median, mode, min, max and standard deviation vs. tolerance, with box plots. Result: all parts in spec
 
 ---
 
