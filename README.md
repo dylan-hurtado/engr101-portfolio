@@ -13,7 +13,7 @@ A two-motor robot car that I drive with a handheld infrared (IR) remote.
 
 <p align="center">
   <img src="06_Photos_and_Video/RC_Car_Build.jpg" width="300" alt="Robot car build: Elegoo Uno R3 on a LEGO chassis">
-  <img src="06_Photos_and_Video/RC_Car_Demo.gif" width="240" alt="Robot car driving">
+  <img src="06_Photos_and_Video/RC_Car_Demo.webp" width="270" alt="Robot car driving">
 </p>
 
 **What it does**
@@ -108,7 +108,7 @@ ENGR-101 Portfolio/
 │   └── drafts/              Earlier versions
 ├── 04_Lab_Reports_and_Data/ Lab reports and data sheets
 ├── 05_AutoCAD_Drawings/     2D engineering drawings (PDF + .dwg)
-└── 06_Photos_and_Video/     Build photos, car demo video and GIF
+└── 06_Photos_and_Video/     Build photos, car demo video and animated preview
 ```
 
 ---
