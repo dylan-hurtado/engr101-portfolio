@@ -11,13 +11,17 @@ This repo collects my work from ENGR-101 (Introduction to Engineering): 3D desig
 
 A two-motor robot car that I drive with a handheld infrared (IR) remote.
 
-<p align="center"><img src="06_Photos_and_Video/RC_Car_Demo.gif" width="240" alt="Robot car driving"></p>
+<p align="center">
+  <img src="06_Photos_and_Video/RC_Car_Build.jpg" width="300" alt="Robot car build: Elegoo Uno R3 on a LEGO chassis">
+  <img src="06_Photos_and_Video/RC_Car_Demo.gif" width="240" alt="Robot car driving">
+</p>
 
 **What it does**
 - Reads button presses from an IR remote using an IR receiver on pin 2
 - Decodes the remote's NEC protocol signals with the `IRremote` library
 - Maps buttons to five commands: **forward, backward, left, right, stop**
-- Drives two DC motors through a motor driver using 6 control pins (direction + enable on each side)
+- Drives two DC motors through an L298N motor driver module using 6 control pins (direction + enable on each side)
+- Built on a LEGO chassis with an Elegoo Uno R3 and battery power, so it runs untethered
 - Turns by spinning one side forward and the other backward
 
 **How I built it**
@@ -27,7 +31,7 @@ A two-motor robot car that I drive with a handheld infrared (IR) remote.
 4. **Tested IR decoding in the Wokwi simulator** with an IR-remote example project (see `wokwi-project.txt`).
 5. **Iterated:** the `drafts/` folder shows earlier versions. The final version (`final_IR-Remote/IR-Remote.ino`) cleans up the code into separate functions for reading the remote and setting the motors.
 
-**Skills:** C/C++ on Arduino, digital I/O, motor drivers, IR communication protocols, debugging with the Serial Monitor, circuit simulation
+**Skills:** C/C++ on Arduino, mechanical assembly, digital I/O, motor drivers, IR communication protocols, debugging with the Serial Monitor, circuit simulation
 
 **Wiring diagram** (drawn from the pin assignments in the final code):
 
@@ -53,11 +57,23 @@ A two-motor robot car that I drive with a handheld infrared (IR) remote.
 |---|---|
 | Ruler – Measuring Lengths | `01_3D_Design/Ruler - Measuring Lengths.png` |
 | Measuring Cup – Measuring Volumes | `01_3D_Design/Measuring Cup - Measuring Volumes.stl` (3D model) |
-| Wearable UV sensor necklace (Lab 5) – "XO" pendant with a heart loop, 3D printed in PLA | `01_3D_Design/Wearable - UV Sensor Necklace.stl` (3D model), `01_3D_Design/Wearable.png`, `06_Photos_and_Video/XO_Keychain_Tinkercad.jpg` |
+| Wearable UV sensor necklace (Lab 5) – "XO" pendant with a heart loop, designed in Tinkercad and 3D printed in PLA (photo below) | `01_3D_Design/Wearable - UV Sensor Necklace.stl` (3D model), `01_3D_Design/Wearable.png`, `06_Photos_and_Video/XO_Keychain_Tinkercad.jpg` |
+
+<p align="center"><img src="06_Photos_and_Video/XO_Necklace_3D_Printed.jpg" width="300" alt="3D-printed XO necklace"></p>
 
 GitHub shows `.stl` files as an interactive 3D view: click one to spin the model around.
 
 **Skills:** 3D modeling, designing for 3D printing, measurement and scale, choosing print materials (PLA, PETG, ABS, PC, carbon fiber)
+
+---
+
+## Water Filtration Build
+
+<p align="center"><img src="06_Photos_and_Video/Water_Filter.jpg" width="300" alt="Layered bottle water filter"></p>
+
+A gravity-fed water filter made from an upside-down plastic bottle packed with layers of filter media, including charcoal and cotton. Dirty, green-tinted water poured in the top came out clear in the beaker below.
+
+**Skills:** design under material constraints, prototyping, testing and observation
 
 ---
 
@@ -92,7 +108,7 @@ ENGR-101 Portfolio/
 │   └── drafts/              Earlier versions
 ├── 04_Lab_Reports_and_Data/ Lab reports and data sheets
 ├── 05_AutoCAD_Drawings/     2D engineering drawings (PDF + .dwg)
-└── 06_Photos_and_Video/     Necklace design, car demo video and GIF
+└── 06_Photos_and_Video/     Build photos, car demo video and GIF
 ```
 
 ---
