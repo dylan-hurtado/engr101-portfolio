@@ -3,13 +3,15 @@
 **Dylan Hurtado** · College of the Canyons · Summer 2026
 Computer Engineering major (planned transfer: Fall 2028)
 
-This folder collects my work from ENGR-101 (Introduction to Engineering): 3D design, Arduino electronics labs, and a remote-controlled robot car that combines everything I learned.
+This repo collects my work from ENGR-101 (Introduction to Engineering): 3D design, AutoCAD drawings, Arduino electronics labs, and a remote-controlled robot car that combines everything I learned.
 
 ---
 
 ## ⭐ Featured Project: IR Remote-Controlled Robot Car
 
 A two-motor robot car that I drive with a handheld infrared (IR) remote.
+
+<p align="center"><img src="06_Photos_and_Video/RC_Car_Demo.gif" width="240" alt="Robot car driving"></p>
 
 **What it does**
 - Reads button presses from an IR remote using an IR receiver on pin 2
@@ -22,12 +24,16 @@ A two-motor robot car that I drive with a handheld infrared (IR) remote.
 1. **Learned each piece separately first:** DC motor control (Lab: `DC_Motor`), then reading the IR remote and printing the codes to the Serial Monitor.
 2. **Mapped the remote:** found the hex code for each button (for example, `0x46` = forward, `0x15` = back, `0x45` = stop).
 3. **Wrote a `motors_set(state)` function** that sets the direction pins for each movement and disables the motors to stop.
-4. **Tested in the Wokwi simulator** before wiring the real car (see `wokwi-project.txt`).
+4. **Tested IR decoding in the Wokwi simulator** with an IR-remote example project (see `wokwi-project.txt`).
 5. **Iterated:** the `drafts/` folder shows earlier versions. The final version (`final_IR-Remote/IR-Remote.ino`) cleans up the code into separate functions for reading the remote and setting the motors.
 
 **Skills:** C/C++ on Arduino, digital I/O, motor drivers, IR communication protocols, debugging with the Serial Monitor, circuit simulation
 
-📹 Demo video: `06_Photos_and_Video/RC_Car_Demo.mp4`
+**Wiring diagram** (drawn from the pin assignments in the final code):
+
+![Wiring diagram](03_RC_Car/wiring_diagram.png)
+
+📹 Full demo video: `06_Photos_and_Video/RC_Car_Demo.mp4`
 
 ---
 
@@ -46,11 +52,22 @@ A two-motor robot car that I drive with a handheld infrared (IR) remote.
 | Design | Files |
 |---|---|
 | Ruler – Measuring Lengths | `01_3D_Design/Ruler - Measuring Lengths.png` |
-| Measuring Cup – Measuring Volumes | `01_3D_Design/Measuring Cup - Measuring Volumes.stl` (2 versions) |
-| Wearable UV sensor (Lab 5) – a necklace-style housing for a UV sensor, 3D printed in PLA | `01_3D_Design/Wearable.png` |
-| XO Keychain (heart + key ring loop) | `06_Photos_and_Video/XO_Keychain_Tinkercad.jpg` |
+| Measuring Cup – Measuring Volumes | `01_3D_Design/Measuring Cup - Measuring Volumes.stl` (3D model) |
+| Wearable UV sensor necklace (Lab 5) – "XO" pendant with a heart loop, 3D printed in PLA | `01_3D_Design/Wearable - UV Sensor Necklace.stl` (3D model), `01_3D_Design/Wearable.png`, `06_Photos_and_Video/XO_Keychain_Tinkercad.jpg` |
+
+GitHub shows `.stl` files as an interactive 3D view: click one to spin the model around.
 
 **Skills:** 3D modeling, designing for 3D printing, measurement and scale, choosing print materials (PLA, PETG, ABS, PC, carbon fiber)
+
+---
+
+## AutoCAD Drawings
+
+<img src="05_AutoCAD_Drawings/Plate%20with%206%20Holes%20-%20Preview.png" width="420" alt="AutoCAD plate drawing">
+
+A fully dimensioned 2D engineering drawing of a 6.000" × 4.000" plate with six Ø0.500" holes, R0.500 cutouts and a 0.500" offset inner profile, made in AutoCAD. The folder also has the `.dwg` source files for this drawing and two earlier practice parts.
+
+**Skills:** AutoCAD, engineering drawing standards, dimensioning and tolerancing basics
 
 ---
 
@@ -71,9 +88,11 @@ ENGR-101 Portfolio/
 ├── 02_Arduino_Labs/         Thermometer, LCD, DC motor code
 ├── 03_RC_Car/
 │   ├── final_IR-Remote/     Final robot car code + Wokwi link
+│   ├── wiring_diagram.png   How the car is wired
 │   └── drafts/              Earlier versions
 ├── 04_Lab_Reports_and_Data/ Lab reports and data sheets
-└── 06_Photos_and_Video/     Keychain design and car demo video
+├── 05_AutoCAD_Drawings/     2D engineering drawings (PDF + .dwg)
+└── 06_Photos_and_Video/     Necklace design, car demo video and GIF
 ```
 
 ---
