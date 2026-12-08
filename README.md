@@ -33,9 +33,11 @@ A two-motor robot car that I drive with a handheld infrared (IR) remote.
 
 **Skills:** C/C++ on Arduino, mechanical assembly, digital I/O, motor drivers, IR communication protocols, debugging with the Serial Monitor, circuit simulation
 
-**Wiring diagram** (drawn from the pin assignments in the final code):
+**Wiring model** (parts and wire colors match the real build; pins from the final code):
 
-![Wiring diagram](03_RC_Car/wiring_diagram.png)
+![Wiring model](03_RC_Car/wiring_model.png)
+
+A simpler schematic version is in `03_RC_Car/wiring_diagram.png`.
 
 📹 Full demo video: `06_Photos_and_Video/RC_Car_Demo.mp4`
 
@@ -104,7 +106,8 @@ ENGR-101 Portfolio/
 ├── 02_Arduino_Labs/         Thermometer, LCD, DC motor code
 ├── 03_RC_Car/
 │   ├── final_IR-Remote/     Final robot car code + Wokwi link
-│   ├── wiring_diagram.png   How the car is wired
+│   ├── wiring_model.png     Picture-style wiring model
+│   ├── wiring_diagram.png   Schematic version
 │   └── drafts/              Earlier versions
 ├── 04_Lab_Reports_and_Data/ Lab reports and data sheets
 ├── 05_AutoCAD_Drawings/     2D engineering drawings (PDF + .dwg)
